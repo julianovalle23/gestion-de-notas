@@ -1,18 +1,30 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
     font-family: Arial, sans-serif;
-    background-color: #f0f2f5;
-    margin: 0;
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
     padding: 20px;
 }
 
 .caja-principal {
-    max-width: 900px;
-    margin: 0 auto;
+    width: 100%;
+    max-width: 400px;
 }
 
 h1 {
     text-align: center;
     color: #333;
+    margin-bottom: 20px;
+    font-size: 24px;
 }
 
 /* Formulario */
@@ -20,44 +32,46 @@ h1 {
     background: white;
     padding: 20px;
     border-radius: 8px;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-    margin-bottom: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
 }
 
 .contador {
     text-align: center;
-    font-weight: bold;
     margin-bottom: 15px;
+    color: #666;
+    font-size: 14px;
 }
 
-.fila-inputs {
-    display: flex;
-    gap: 15px;
-    flex-wrap: wrap;
-    margin-bottom: 20px;
-}
-
+/* Inputs */
 .grupo {
-    flex: 1;
-    min-width: 150px;
+    margin-bottom: 15px;
 }
 
 .grupo label {
     display: block;
     margin-bottom: 5px;
-    font-weight: bold;
+    color: #333;
+    font-weight: normal;
+    font-size: 14px;
 }
 
 .grupo input {
     width: 100%;
-    padding: 8px;
-    border: 1px solid #ccc;
+    padding: 10px;
+    border: 1px solid #ddd;
     border-radius: 4px;
+    font-size: 14px;
+}
+
+.grupo input:focus {
+    outline: none;
+    border-color: #4CAF50;
 }
 
 .error {
     color: red;
     font-size: 12px;
+    margin-top: 3px;
     display: none;
 }
 
@@ -71,111 +85,132 @@ h1 {
 
 /* Botones */
 .botones {
-    text-align: center;
+    margin-top: 20px;
 }
 
 button {
-    padding: 10px 20px;
+    width: 100%;
+    padding: 12px;
     border: none;
     border-radius: 4px;
     cursor: pointer;
     font-size: 14px;
-    margin: 5px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.btn-agregar {
+    background-color: #4CAF50;
     color: white;
 }
 
-.btn-agregar { background-color: #007bff; }
-.btn-agregar:hover { background-color: #0056b3; }
+.btn-agregar:hover {
+    background-color: #45a049;
+}
 
-.btn-calcular { background-color: #28a745; }
-.btn-calcular:hover { background-color: #1e7e34; }
+.btn-calcular {
+    background-color: #4CAF50;
+    color: white;
+    margin-bottom: 10px;
+}
 
-.btn-borrar { background-color: #dc3545; }
-.btn-borrar:hover { background-color: #c82333; }
+.btn-calcular:hover {
+    background-color: #45a049;
+}
+
+.btn-borrar {
+    background-color: #f44336;
+    color: white;
+}
+
+.btn-borrar:hover {
+    background-color: #da190b;
+}
 
 /* Resultados */
 .caja-resultados {
     background: white;
     padding: 20px;
     border-radius: 8px;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    margin-top: 20px;
 }
 
 .aviso {
     text-align: center;
-    color: #777;
-}
-
-.titulo-seccion {
-    border-bottom: 2px solid #007bff;
-    padding-bottom: 5px;
-    margin-top: 20px;
-    color: #007bff;
+    color: #999;
+    padding: 20px;
 }
 
 /* Lista de alumnos */
 .lista-alumnos {
     display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
+    flex-direction: column;
+    gap: 10px;
     margin-top: 15px;
 }
 
 .tarjeta-alumno {
-    background: #f8f9fa;
-    border: 1px solid #ddd;
-    border-left: 5px solid #007bff;
+    background: #f9f9f9;
+    border-left: 4px solid #4CAF50;
     padding: 15px;
-    width: 200px;
     border-radius: 4px;
 }
 
 .tarjeta-alumno.aprobado {
-    border-left-color: #28a745;
+    border-left-color: #4CAF50;
 }
 
 .tarjeta-alumno.reprobado {
-    border-left-color: #dc3545;
+    border-left-color: #f44336;
 }
 
 .nombre-alumno {
     font-weight: bold;
-    font-size: 16px;
-    margin-bottom: 5px;
+    margin-bottom: 8px;
+    color: #333;
 }
 
 .dato-nota {
-    font-size: 14px;
-    color: #555;
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 3px;
 }
 
 .promedio-final {
     margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #ddd;
     font-weight: bold;
     color: #333;
-    border-top: 1px solid #ccc;
-    padding-top: 5px;
 }
 
 /* Estadísticas */
 .caja-estadisticas {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
     gap: 10px;
-    flex-wrap: wrap;
-    margin-top: 20px;
+    margin-top: 15px;
 }
 
 .dato-curso {
-    background: #e9ecef;
+    background: #f0f0f0;
     padding: 10px;
     border-radius: 4px;
-    flex: 1;
     text-align: center;
-    min-width: 120px;
 }
 
 .valor-grande {
-    font-size: 18px;
+    font-size: 20px;
     font-weight: bold;
-    color: #007bff;
+    color: #4CAF50;
+    margin-top: 5px;
+}
+
+.titulo-seccion {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #4CAF50;
 }

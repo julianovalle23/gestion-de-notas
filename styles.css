@@ -1,0 +1,181 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 20px;
+}
+
+.caja-principal {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+/* Formulario */
+.caja-formulario {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.contador {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.fila-inputs {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.grupo {
+    flex: 1;
+    min-width: 150px;
+}
+
+.grupo label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.grupo input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.error {
+    color: red;
+    font-size: 12px;
+    display: none;
+}
+
+.grupo.mal input {
+    border-color: red;
+}
+
+.grupo.mal .error {
+    display: block;
+}
+
+/* Botones */
+.botones {
+    text-align: center;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    margin: 5px;
+    color: white;
+}
+
+.btn-agregar { background-color: #007bff; }
+.btn-agregar:hover { background-color: #0056b3; }
+
+.btn-calcular { background-color: #28a745; }
+.btn-calcular:hover { background-color: #1e7e34; }
+
+.btn-borrar { background-color: #dc3545; }
+.btn-borrar:hover { background-color: #c82333; }
+
+/* Resultados */
+.caja-resultados {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.aviso {
+    text-align: center;
+    color: #777;
+}
+
+.titulo-seccion {
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 5px;
+    margin-top: 20px;
+    color: #007bff;
+}
+
+/* Lista de alumnos */
+.lista-alumnos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.tarjeta-alumno {
+    background: #f8f9fa;
+    border: 1px solid #ddd;
+    border-left: 5px solid #007bff;
+    padding: 15px;
+    width: 200px;
+    border-radius: 4px;
+}
+
+.tarjeta-alumno.aprobado {
+    border-left-color: #28a745;
+}
+
+.tarjeta-alumno.reprobado {
+    border-left-color: #dc3545;
+}
+
+.nombre-alumno {
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.dato-nota {
+    font-size: 14px;
+    color: #555;
+}
+
+.promedio-final {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #333;
+    border-top: 1px solid #ccc;
+    padding-top: 5px;
+}
+
+/* Estadísticas */
+.caja-estadisticas {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.dato-curso {
+    background: #e9ecef;
+    padding: 10px;
+    border-radius: 4px;
+    flex: 1;
+    text-align: center;
+    min-width: 120px;
+}
+
+.valor-grande {
+    font-size: 18px;
+    font-weight: bold;
+    color: #007bff;
+}

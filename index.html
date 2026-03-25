@@ -18,32 +18,31 @@
                 <div class="fila-inputs">
                     <div class="grupo">
                         <label>Nombre:</label>
-                        <input type="text" id="nombre" placeholder="Ej: Juan Perez">
+                        <input type="text" id="nombre" placeholder="Ej: Juan Perez" required>
                         <span class="error">Falta el nombre</span>
                     </div>
                     
                     <div class="grupo">
                         <label>Nota 1:</label>
-                        <input type="number" id="nota1" min="0" max="100">
+                        <input type="number" id="nota1" min="0" max="100" required>
                         <span class="error">Nota inválida</span>
                     </div>
                     
                     <div class="grupo">
                         <label>Nota 2:</label>
-                        <input type="number" id="nota2" min="0" max="100">
+                        <input type="number" id="nota2" min="0" max="100" required>
                         <span class="error">Nota inválida</span>
                     </div>
                     
                     <div class="grupo">
                         <label>Nota 3:</label>
-                        <input type="number" id="nota3" min="0" max="100">
+                        <input type="number" id="nota3" min="0" max="100" required>
                         <span class="error">Nota inválida</span>
                     </div>
                 </div>
 
                 <div class="botones">
                 <button type="submit" class="btn-agregar">Agregar</button>
-                <button type="button" class="btn-calcular" onclick="mostrarTodo()">Ver Resultados</button>
                 </div>
             </form>
         </div>

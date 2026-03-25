@@ -3,16 +3,15 @@ let listaNombres = [];
 let listaNotas = [];
 const MAX_ALUMNOS = 10;
 
-// Referencias al HTML
+
 const formulario = document.getElementById('mi-formulario');
 const zonaResultados = document.getElementById('zona-resultados');
 const contadorSpan = document.getElementById('contador-alumnos');
 
-// Función para validar
+
 function validar(nombre, n1, n2, n3) {
     let todoBien = true;
 
-    // Limpiar errores anteriores
     document.querySelectorAll('.grupo').forEach(g => g.classList.remove('mal'));
 
     if (nombre.trim() === "") {

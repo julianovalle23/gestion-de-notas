@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notas de Alumnos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="caja-principal">
+        <h1>Gestión de Notas</h1>
+        
+        <!-- Formulario -->
+        <div class="caja-formulario">
+            <p class="contador">Alumnos: <span id="contador-alumnos">0</span> / 10</p>
+            
+            <form id="mi-formulario">
+                <div class="fila-inputs">
+                    <div class="grupo">
+                        <label>Nombre:</label>
+                        <input type="text" id="nombre" placeholder="Ej: Juan Perez">
+                        <span class="error">Falta el nombre</span>
+                    </div>
+                    
+                    <div class="grupo">
+                        <label>Nota 1:</label>
+                        <input type="number" id="nota1" min="0" max="100">
+                        <span class="error">Nota inválida</span>
+                    </div>
+                    
+                    <div class="grupo">
+                        <label>Nota 2:</label>
+                        <input type="number" id="nota2" min="0" max="100">
+                        <span class="error">Nota inválida</span>
+                    </div>
+                    
+                    <div class="grupo">
+                        <label>Nota 3:</label>
+                        <input type="number" id="nota3" min="0" max="100">
+                        <span class="error">Nota inválida</span>
+                    </div>
+                </div>
+                
